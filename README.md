@@ -9,7 +9,7 @@ An end-to-end deepfake video detection system that classifies uploaded videos as
 | ROC-AUC | **99.71%** | 99.54% | 79.9% |
 | Balanced Accuracy | **97.36%** | **96.93%** | **75.32%** |
 
-Trained on **FaceForensics++**, evaluated on both clean and compressed test splits to reflect real-world video quality, and cross-tested on **Celeb-DF-v2** to check generalization beyond the training distribution - where performance drops significantly, highlighting that FaceForensics++-specific artifacts don't fully transfer to unseen manipulation methods. Note the Celeb-DF-v2 evaluation reuses the decision threshold tuned on FaceForensics++ test data rather than recalibrating on Celeb-DF-v2 itself, so AUC (threshold-independent) is the more reliable number to compare there - balanced accuracy at that threshold is less meaningful out-of-distribution.
+Trained on **FaceForensics++**, evaluated on both clean and compressed test splits to reflect real-world video quality, and cross-tested on **Celeb-DF-v2** to check generalization beyond the training distribution - where performance drops significantly, highlighting that FaceForensics++-specific artifacts don't fully transfer to unseen manipulation methods. Note the Celeb-DF-v2 evaluation reuses the decision threshold tuned on FaceForensics++ validation data rather than recalibrating on Celeb-DF-v2 itself, so AUC (threshold-independent) is the more reliable number to compare there - balanced accuracy at that threshold is less meaningful out-of-distribution.
 
 ## Features
 
